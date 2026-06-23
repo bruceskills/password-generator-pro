@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PasswordGenerator Pro 1.0</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <div class="header">
+      <span style="font-size: 24px">🔐</span>
+      <h3>PasswordGenerator Pro 1.0</h3>
+    </div>
+    <div class="card">
+      <div class="label-group">
+        <span><label for="length-slider">Tamanho da senha</label></span
+        ><span id="length-val">16</span>
+      </div>
+      <input type="range" id="length-slider" min="4" max="64" value="16" />
+      <div class="options-grid">
+        <label class="option-item"
+          ><input type="checkbox" id="inc-upper" checked /> Letras maiúsculas</label
+        >
+        <label class="option-item"
+          ><input type="checkbox" id="inc-lower" checked /> Letras minúsculas</label
+        >
+        <label class="option-item"
+          ><input type="checkbox" id="inc-numbers" checked /> Números</label
+        >
+        <label class="option-item"
+          ><input type="checkbox" id="inc-symbols" checked /> Caracteres especiais</label
+        >
+      </div>
+    </div>
+    <div id="pass-display">---</div>
+    <button id="generate">Gerar Senha</button>
+    <div class="footer">
+      Desenvolvido por
+      <strong><a href="https://github.com/bruceskills" target="_blank">BRUCESKILLS™</a></strong
+      ><br />
+      <a href="https://github.com/bruceskills" target="_blank">https://github.com/bruceskills</a>
+    </div>
+    <script type="module" src="./popup.ts"></script>
+  </body>
+</html>
